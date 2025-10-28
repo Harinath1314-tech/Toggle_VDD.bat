@@ -1,4 +1,4 @@
-# VDD Device Toggle Utility
+# VDD Device Toggle Utility ✅
 
 A simple Windows batch script that provides a menu-based interface to toggle the Virtual Display Driver (VDD) on/off without using Device Manager.
 
