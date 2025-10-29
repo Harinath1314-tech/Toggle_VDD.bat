@@ -59,4 +59,4 @@ A simple Windows batch script that provides a menu-based interface to toggle the
 MIT License - Free to use and modify
 
 ## Author
-Your Name (October 2025)
+Harinath PK (October 2025)
